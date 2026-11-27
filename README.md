@@ -4,7 +4,6 @@
 
 Repositori ini berisi *source code* antarmuka web (*frontend*) TanyaGizi, yaitu bagian dari skripsi Program Studi Teknik Informatika, Fakultas Teknologi Informasi, Universitas Tarumanagara.
 
-| | |
 |---|---|
 | **Perancang** | Aliyah Zahrah (535220243) |
 | **Dosen pembimbing** | Bagus Mulyawan, S.Kom., M.M. |
