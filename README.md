@@ -66,7 +66,7 @@ Parameter utama sistem:
 | RAGAS | *Faithfulness* 0,9835 dan *Answer Relevancy* 0,7308 |
 | Latensi | Rata-rata 17,74 detik |
 | *Blackbox* | 6 dari 6 skenario valid |
-| *Whitebox* | 15 *test* lulus dengan *coverage* 99% |
+| *Whitebox* | 22 *test case* lulus dengan *coverage* 99% |
 | Validasi ahli gizi | Skor 3,94 (kategori Sesuai) |
 | Kuesioner pengguna | 35 responden dengan rata-rata 4,67 |
 
