@@ -17,6 +17,8 @@ Repositori ini berisi *source code* antarmuka web (*frontend*) TanyaGizi, yaitu 
 | *Source code* evaluasi (Google Colab) | https://colab.research.google.com/drive/1--JUrg5Q6OToEmuflH4jubnMGld7x9wI |
 | *Source code* pengujian *whitebox* (Google Colab) | https://colab.research.google.com/drive/1sMHC_-MMTCCvgFyhPxEq5JGZhf3HxL7W |
 | Desain antarmuka (Figma) | https://www.figma.com/design/AZZIuiXFG8xyL8HKFajpd3/TanyaGizi?node-id=0-1&t=xZqeBmqmZDGJdMpH-1 |
+| Validasi dataset oleh ahli gizi | https://drive.google.com/file/d/185N76tsilx-ks7pT4PKzbrAYrfBg3QmO/view?usp=drive_link |
+| Validasi sistem oleh ahli gizi | https://drive.google.com/file/d/1r194n5AeHeqfAjB2Csrb8P7Sm9KvyMb_/view?usp=drive_link |
 
 ## Buku Manual
 
