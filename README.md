@@ -67,7 +67,7 @@ Parameter utama sistem:
 | Kualitas jawaban | *Precision* 0,9277, *Recall* 0,8526, F1 0,8737, ROUGE-L 0,8549 |
 | RAGAS | *Faithfulness* 0,9835 dan *Answer Relevancy* 0,7308 |
 | Latensi | Rata-rata 17,74 detik |
-| *Blackbox* | 6 dari 6 skenario valid |
+| *Blackbox* | 12 dari 12 skenario valid, termasuk 7 pertanyaan di luar cakupan |
 | *Whitebox* | 22 *test case* lulus dengan *coverage* 99% |
 | Validasi ahli gizi | Skor 3,94 (kategori Sesuai) |
 | Kuesioner pengguna | 35 responden dengan rata-rata 4,67 |
